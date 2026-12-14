@@ -9,3 +9,7 @@ DerivedData/
 *.app
 *.zip
 *.dmg
+
+# Python (scripts/)
+__pycache__/
+*.pyc
