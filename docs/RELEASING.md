@@ -79,16 +79,6 @@ Sparkle's tools come from the checksum-pinned Sparkle SwiftPM artifact
 (`.build/artifacts/.../Sparkle/bin`), matching the framework version in
 `Package.resolved`.
 
-## Next release: 0.2.0 (not yet published)
-
-The next public version is 0.2.0, above the 0.1.x trial versions. The default in
-`scripts/build-app.sh` and the prepared changelog sections use 0.2.0. Sparkle
-2.10.1 is planned via the separate PR #15, which must be merged before the final
-candidate is checked. Distribution will keep the existing self-signed certificate
-without notarization. Mac verification and publication approval are still pending.
-This preparation does not authorize a tag, release, or publication. After those
-checks and separate approval, the release tag will be `0.2.0` (without `v`).
-
 ## Release checklist
 
 1. Bump the default version (`version="${KRADO_VERSION:-…}"`) in
